@@ -667,6 +667,7 @@ void WifiStaTask(void *parameter) {
   bool Server_Started = false;
   WiFi.mode(WIFI_STA);                                   
   WiFi.setSleep(false);                               // kein Stromsparen: schnellere Antworten von Webseite und OTA
+  printf("WLAN: %s  MAC: %s\r\n", ssid, WiFi.macAddress().c_str());   // MAC fuer die IP-Tabelle / Unifi
   WIFI_Connect();
   while(1){
     if(WiFi.status() != WL_CONNECTED)

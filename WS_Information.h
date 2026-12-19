@@ -17,10 +17,10 @@
 // Netzwerk
 #define HD_HOSTNAME       "hockeydisplay"         // Name im Netzwerk und fuer das OTA-Update
 #define HD_USE_STATIC_IP  1                       // 1: feste IP-Adresse im WLAN    0: Adresse per DHCP
-#define HD_IP             192,168,1,16
-#define HD_GATEWAY        192,168,1,1
+#define HD_IP             192,168,5,16      // HTHC-IoT (nur 2,4 GHz, WPA2)
+#define HD_GATEWAY        192,168,5,1
 #define HD_SUBNET         255,255,255,0
-#define HD_DNS            192,168,1,1
+#define HD_DNS            192,168,5,1
 
 // Details about devices on the Waveshare cloud
 #define MQTT_Server   "mqtt.waveshare.cloud"
