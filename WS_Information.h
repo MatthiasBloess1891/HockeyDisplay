@@ -16,7 +16,7 @@
 
 // Netzwerk
 #define HD_HOSTNAME       "hockeydisplay"         // Name im Netzwerk und fuer das OTA-Update
-#define HD_USE_STATIC_IP  1                       // 1: feste IP-Adresse im WLAN    0: Adresse per DHCP
+#define HD_USE_STATIC_IP  0                       // 0: per DHCP (Reservierung .16 in Unifi)   1: feste IP (im HTHC-IoT kein IP-Verkehr)
 #define HD_IP             192,168,5,16      // HTHC-IoT (nur 2,4 GHz, WPA2)
 #define HD_GATEWAY        192,168,5,1
 #define HD_SUBNET         255,255,255,0

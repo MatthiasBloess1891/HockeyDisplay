@@ -72,7 +72,7 @@ git push                 # eigenen Stand hochladen
 
 ## Netzwerk und Firmware-Update
 
-- WLAN `HTHC-IoT` (nur 2,4 GHz, WPA2) mit fester Adresse **192.168.5.16**, Gateway und DNS 192.168.5.1, Netzmaske 255.255.255.0 (`WS_Information.h`). Mit `HD_USE_STATIC_IP 0` bezieht der ESP32 die Adresse per DHCP.
+- WLAN `HTHC-IoT` (nur 2,4 GHz, WPA2) mit fester Adresse **192.168.5.16**, Gateway und DNS 192.168.5.1, Netzmaske 255.255.255.0 (`WS_Information.h`). Die Adresse kommt per DHCP mit fester Reservierung in Unifi (`HD_USE_STATIC_IP 0`): Mit fest im ESP eingestellter IP kam im HTHC-IoT kein IP-Verkehr zustande.
 - Hostname: `hockeydisplay`
 - Ethernet ist aus der Waveshare-Demo weiterhin aktiv.
 - **OTA:** Nach dem ersten Upload per USB erscheint in der Arduino IDE unter „Werkzeuge → Port“ der Netzwerk-Port `hockeydisplay`. Beim Upload fragt die IDE nach dem OTA-Passwort aus `secrets.h`.
@@ -303,3 +303,4 @@ Der erste Test prüft alle Mitschnitte auf gültige Prüfsummen und vergleicht d
 | 28.11.2026 | Spielbetrieb: Bedienung auf der Anzeigeseite (Tore, Play/Pause, Zeitkorrektur, Spielformen, Neues Spiel), `HD_Game`, `/api/game`. GAST steht auf der Seite jetzt links, HEIM rechts. |
 | 28.11.2026 | Horn: 2 s am Ende eines Viertels, 1 s am Ende einer Pause, Horn-Taste (2 s). Anzeige „PAUSE“ auf der Webseite. Tasten GAST, Play, Pause und HEIM gleich groß. |
 | 19.12.2026 | Umzug ins IoT-WLAN `HTHC-IoT` (nur 2,4 GHz, WPA2): feste IP 192.168.5.16, Gateway/DNS 192.168.5.1. MAC-Adresse wird beim Start im Seriellen Monitor ausgegeben. |
+| 19.12.2026 | Adresse per DHCP (Reservierung 192.168.5.16 in Unifi) statt fest im ESP: mit fester IP kein IP-Verkehr im HTHC-IoT. |
